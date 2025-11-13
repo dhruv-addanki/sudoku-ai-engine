@@ -51,6 +51,9 @@ public class PuzzleGenerator {
             if (givens < minGivens || givens > maxGivens) {
                 continue;
             }
+            if (!puzzle.isValid()) {
+                continue;
+            }
             PuzzleRater.Rating rating = rater.rate(puzzle.cloneDeep());
             if (rating.difficulty() == target) {
                 puzzle.initCandidates();

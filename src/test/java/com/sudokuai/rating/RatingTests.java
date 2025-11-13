@@ -8,8 +8,8 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class RatingTests {
     private static final String SOLVED = "534678912672195348198342567859761423426853791713924856961537284287419635345286179";
-    private static final String MEDIUM = "..9748..1...6.7....2....9..7.....24.64.1.59.23.85.....9..2....1....4.5...5..7631..";
-    private static final String TOUGH = "1....7.9.3..2...8..9..3..5.4..1..9.7..4...3..8..9..7.1..8..6..93...2..5.7.1....4";
+    private static final String MEDIUM = "53..7...267....34819.....678...614...268....171392....961537........96..3..286179";
+    private static final String TOUGH = ".3.6.8.1.6.2.9.3.8.9.3.2.6.8.9.6.4.3.2.8.3.9.7.3.2.8.6.6.5.7.8.2.7.1.6.5.4.2.6.7.";
 
     @Test
     void solvedGridCountsAsEasy() {

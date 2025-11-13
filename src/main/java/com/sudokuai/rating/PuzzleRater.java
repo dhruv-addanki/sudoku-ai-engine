@@ -39,12 +39,12 @@ public class PuzzleRater {
         if (!solvedLogically) {
             return Difficulty.EXPERT;
         }
-        int nakedHiddenThreshold = Math.max(indexOf("Naked Single"), indexOf("Hidden Single"));
-        if (hardestIndex <= nakedHiddenThreshold && stepCount < 50 && avgCandidates < 3.5) {
-            return Difficulty.EASY;
+        int singlesThreshold = Math.max(indexOf("Naked Single"), indexOf("Hidden Single"));
+        if (hardestIndex <= singlesThreshold) {
+            return stepCount < 20 ? Difficulty.EASY : Difficulty.MEDIUM;
         }
         int xwingIndex = indexOf("X-Wing");
-        if (hardestIndex < xwingIndex && stepCount < 120) {
+        if (hardestIndex < xwingIndex) {
             return Difficulty.MEDIUM;
         }
         if (hardestIndex == xwingIndex || avgCandidates >= 4) {
